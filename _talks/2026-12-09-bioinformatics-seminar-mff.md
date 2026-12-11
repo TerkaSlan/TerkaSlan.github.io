@@ -5,6 +5,7 @@ type: "Talk"
 venue: "Bioinformatics Seminar, Faculty of Mathematics and Physics"
 location: "Charles University, Prague"
 date: 2026-12-09
-upcoming: true
 link: "https://bioinformatika.mff.cuni.cz/seminar/"
+slides: "/files/seminar-2026-12-09-public.pptx"
+slides_label: "slides (.pptx)"
 ---
