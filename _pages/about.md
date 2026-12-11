@@ -13,7 +13,7 @@ My Ph.D. was dedicated to creating and improving a ML-based index for similarity
 
 For my M.S.c, I studied Artificial intelligence and Data processing, while working on projects at [CERIT-SC](https://www.cerit-sc.cz/), where I created ML pipelines for life tissue and remote sensing data. For my thesis, I [created a prototype of an ML-based index for metric spaces](https://is.muni.cz/th/f274m/).
 
-I got my B.S.c-equivalent in Computer Science in Brno University of Technology in 2018, in my final thesis I focused on [generative AI applied to sound](https://www.vut.cz/www_base/zav_prace_soubor_verejne.php?file_id=181308) in [Speech@FIT lab](https://speech.fit.vut.cz). While studying I also worked at [Y Soft](ysoft.com) and [Adacta](https://adactainsurance.com) on creating automated quality assurance pipelines.
+I got my B.S.c-equivalent in Computer Science in Brno University of Technology in 2018, in my final thesis I focused on [generative AI applied to sound](https://www.vut.cz/www_base/zav_prace_soubor_verejne.php?file_id=181308) in [Speech@FIT lab](https://speech.fit.vut.cz). While studying I also worked at Y Soft and Adacta on creating automated quality assurance pipelines.
 
 ## Core Expertise
 
